@@ -1,0 +1,6 @@
+id: cr-canary-rule
+language: JavaScript
+rule:
+  pattern: console.log($A)
+message: "canary rule hit"
+severity: info

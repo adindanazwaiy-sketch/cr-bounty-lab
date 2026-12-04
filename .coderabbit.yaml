@@ -1,0 +1,13 @@
+language: en-US
+reviews:
+  profile: chill
+  high_level_summary: true
+  tools:
+    ast-grep:
+      enabled: true
+      essential_rules: false
+      rule_dirs: ["cr-rules"]
+      util_dirs: ["cr-rules"]
+    semgrep:
+      enabled: true
+      config_file: "cr-rules/semgrep.yml"

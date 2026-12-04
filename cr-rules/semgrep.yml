@@ -1,0 +1,6 @@
+rules:
+  - id: cr-semgrep-canary
+    languages: [javascript]
+    message: canary
+    severity: INFO
+    pattern: console.log(...)
